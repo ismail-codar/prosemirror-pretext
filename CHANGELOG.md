@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
 ### Changed
 
@@ -139,8 +139,6 @@
   Why it went unnoticed: the copy test asserted the *data* and threw away the
   MIME type it was handed (`setData: (_t, d) => …`). It could not see the flavour
   that was missing. It asserts the types now.
-
-### Added
 
 - **The IME composition is visible while it is being composed.** Everything
   about composition was handled except showing it: `compositionstart` set a
